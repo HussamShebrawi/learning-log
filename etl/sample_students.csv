@@ -1,0 +1,13 @@
+student_id,name,major,age,grade
+1001,Sara Nasser,Data Science,21,85.5
+1002,Omar Fayez,Artificial Intelligence,22,91.2
+1003,Lina Rahma,Robotics,19,78.4
+1004,Amina Khalil,Artificial Intelligence,20,88.9
+1005,Yousef Bardai,Cybersecurity,23,96.7
+1006,Hala Adawi,Data Science,20,79.0
+1007,Zain Musa,Robotics,21,104.2
+1008,Rana Houri,Artificial Intelligence,22,87.5
+1009,Jad Faris,Cybersecurity,20,91.6
+1010,Lama Shaheen,Data Science,21,82.3
+1011,Tarek Sabbagh,Robotics,22,90.0
+1012,Noor Kanaan,Artificial Intelligence,not-a-number,95.5
